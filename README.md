@@ -44,8 +44,9 @@ Reviews System: адаптивна зміна кількості карток в
 
 Design Details: декоративні акценти через псевдоелементи ::before та ::after.
 
-📁 Структура проєкту
+## 📁 Структура проєкту
 
+```text
 src/
 ├── css/
 │   ├── base/          # base.css, fonts.css, reset.css, variables.css
