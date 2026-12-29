@@ -14,16 +14,16 @@
     <!-- <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/modern-normalize@2.0.0/modern-normalize.min.css" /> -->
-
-    <script type="module" crossorigin src="./assets/index-DvJtOEiK.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DSWF43RH.css">
+
+    <script type="module" crossorigin src="./assets/index-C1oKuovK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DWPRyMX4.css">
   </head>
   <body>
     <header class="header">
   <div class="container header-container">
     <a href="index.html" class="logo header-logo">watchcharm</a>
 
-    <nav class="nav header-nav">
+    <nav class="nav header-nav" aria-label="Основна навігація">
       <ul class="nav-list header-nav-list">
         <li class="nav-item header-nav-item">
           <a class="nav-link header-nav-link" href="index.html">Home</a>
@@ -48,33 +48,48 @@
 
     <ul class="social-list header-social-list">
       <li class="social-item header-social-item">
-        <a class="social-link header-social-link" href="https://www.facebook.com/" target="_blank">
-          <svg class="social-icon header-social-icon" width="20" height="20">
+        <a
+          class="social-link header-social-link"
+          href="https://www.facebook.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm на Facebook">
+          <svg class="social-icon header-social-icon" width="20" height="20" aria-hidden="true">
             <use href="./icons/sprite.svg#icon-facebook"></use>
           </svg>
         </a>
       </li>
       <li class="social-item header-social-item">
-        <a class="social-link header-social-link" href="https://www.instagram.com/" target="_blank">
-          <svg class="social-icon header-social-icon" width="20" height="20">
+        <a
+          class="social-link header-social-link"
+          href="https://www.instagram.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm в Instagram">
+          <svg class="social-icon header-social-icon" width="20" height="20" aria-hidden="true">
             <use href="./icons/sprite.svg#icon-instagram"></use>
           </svg>
         </a>
       </li>
       <li class="social-item header-social-item">
-        <a class="social-link header-social-link" href="https://www.youtube.com/" target="_blank">
-          <svg class="social-icon header-social-icon" width="20" height="20">
+        <a
+          class="social-link header-social-link"
+          href="https://www.youtube.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm на YouTube">
+          <svg class="social-icon header-social-icon" width="20" height="20" aria-hidden="true">
             <use href="./icons/sprite.svg#icon-youtube"></use>
           </svg>
         </a>
       </li>
     </ul>
-
     <button
       class="burger-menu js-open-menu"
       type="button"
       aria-expanded="false"
-      aria-controls="mobile-menu">
+      aria-controls="mobile-menu"
+      aria-label="Відкрити меню">
       <svg class="burger-icon" width="34" height="34">
         <use href="./icons/sprite.svg#icon-menu"></use>
       </svg>
@@ -88,14 +103,16 @@
   <div class="container hero-container">
     <div class="hero-box">
       <div class="hero-text-box">
-        <h1 class="hero-title"
-          >Welcome to our <span class="hero-accent"> collection </span>of premium watches
+        <h1 class="hero-title">
+          Welcome to our
+          <span class="hero-accent">collection</span>
+          of premium watches
         </h1>
-        <p class="hero-description"
-          >Our watches are not just timepieces, but also an expression of your personality and
+        <p class="hero-description">
+          Our watches are not just timepieces, but also an expression of your personality and
           lifestyle. From classic designs to modern ones, we have a watch to suit every taste and
-          occasion.</p
-        >
+          occasion.
+        </p>
       </div>
       <div class="hero-review-box">
         <picture class="hero-review-img-box">
@@ -111,13 +128,14 @@
           <img
             class="hero-review-img"
             src="data:image/webp;base64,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"
-            alt="Foto Our Happy Customers"
+            alt="Our happy customers"
             width="146"
-            height="60" />
+            height="60"
+            decoding="async" />
         </picture>
         <a class="hero-scroll" href="#catalog-section">Scroll down</a>
-      </div></div
-    >
+      </div>
+    </div>
     <picture class="hero-watch-img-box">
       <source
         srcset="./assets/hero-w-d@1x-qYIcqBkT.webp 1x, ./assets/hero-w-d@2x-Dj09u0lW.webp 2x"
@@ -131,9 +149,11 @@
       <img
         class="hero-watch-img"
         src="./assets/hero-w-d@1x-qYIcqBkT.webp"
-        alt="Foto Luxury Men's Watch"
+        alt="Luxury men's watch"
         width="1150"
-        height="500" />
+        height="500"
+        fetchpriority="high"
+        decoding="sync" />
     </picture>
   </div>
 </section>
@@ -169,6 +189,7 @@
         class="about-img"
         src="./assets/about-d@1x-DJAv0kSA.webp"
         alt="Foto Luxury Men's Watch"
+        loading="lazy"
         width="530"
         height="532" />
     </picture>
@@ -195,7 +216,8 @@
               src="./assets/catalog-d-1@1x-F8p2_kPw.webp"
               alt="Foto Garmin Fenix 7X Pro Sapphire Solar"
               width="304"
-              height="312" />
+              height="312"
+              loading="lazy" />
           </picture>
           <h3 class="subtitle-section catalog-subtitle">Garmin Fenix 7X Pro Sapphire Solar</h3>
           <p class="catalog-price">€500</p>
@@ -217,7 +239,8 @@
               src="./assets/catalog-d-2@1x-D2DvVDrP.webp"
               alt="Foto Garmin Marq Athlete"
               width="304"
-              height="312" />
+              height="312"
+              loading="lazy" />
           </picture>
           <h3 class="subtitle-section catalog-subtitle">Garmin Marq Athlete</h3>
           <p class="catalog-price">€450</p>
@@ -239,7 +262,8 @@
               src="./assets/catalog-d-3@1x-y5uOzzzh.webp"
               alt="Foto Garmin Descent MK1 "
               width="304"
-              height="312" />
+              height="312"
+              loading="lazy" />
           </picture>
           <h3 class="subtitle-section catalog-subtitle">Garmin Descent MK1</h3>
           <p class="catalog-price">€680</p>
@@ -261,7 +285,8 @@
               src="./assets/catalog-d-4@1x-7-i88gM-.webp"
               alt="Foto Garmin D2 Delta PX"
               width="304"
-              height="312" />
+              height="312"
+              loading="lazy" />
           </picture>
           <h3 class="subtitle-section catalog-subtitle">Garmin D2 Delta PX</h3>
           <p class="catalog-price">€380</p>
@@ -283,7 +308,8 @@
               src="./assets/catalog-d-5@1x-CsuAvWWK.webp"
               alt="Foto Garmin Fenix 6 Pro Solar"
               width="304"
-              height="312" />
+              height="312"
+              loading="lazy" />
           </picture>
           <h3 class="subtitle-section catalog-subtitle">Garmin Fenix 6 Pro Solar</h3>
           <p class="catalog-price">€400</p>
@@ -305,7 +331,8 @@
               src="./assets/catalog-d-6@1x-WQMfrHLm.webp"
               alt="Foto Tube Watch S42 Date Steel With Black Case"
               width="304"
-              height="312" />
+              height="312"
+              loading="lazy" />
           </picture>
           <h3 class="subtitle-section catalog-subtitle">
             Tube Watch S42 Date Steel With Black Case
@@ -600,7 +627,8 @@
             src="./assets/contact-d@1x-DWAPnnub.webp"
             alt="Luxury Men's Watch"
             width="530"
-            height="556" />
+            height="556"
+            loading="lazy" />
         </picture>
       </article>
     </div>
@@ -614,25 +642,52 @@
     <div class="footer-box">
       <div class="footer-top-box">
         <div class="footer-social-box">
-          <a href="/" class="logo footer-logo">watchcharm</a>
+          <a href="index.html" class="logo footer-logo">watchcharm</a>
           <ul class="social-list footer-social-list">
             <li class="social-item footer-social-item">
-              <a class="social-link footer-social-link" href="https://www.facebook.com/">
-                <svg class="social-icon footer-social-icon" width="20" height="20">
+              <a
+                class="social-link footer-social-link"
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Watch Charm на Facebook">
+                <svg
+                  class="social-icon footer-social-icon"
+                  width="20"
+                  height="20"
+                  aria-hidden="true">
                   <use href="./icons/sprite.svg#icon-facebook"></use>
                 </svg>
               </a>
             </li>
             <li class="social-item footer-social-item">
-              <a class="social-link footer-social-link" href="https://www.instagram.com/">
-                <svg class="social-icon footer-social-icon" width="20" height="20">
+              <a
+                class="social-link footer-social-link"
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Watch Charm в Instagram">
+                <svg
+                  class="social-icon footer-social-icon"
+                  width="20"
+                  height="20"
+                  aria-hidden="true">
                   <use href="./icons/sprite.svg#icon-instagram"></use>
                 </svg>
               </a>
             </li>
             <li class="social-item footer-social-item">
-              <a class="social-link footer-social-link" href="https://www.youtube.com/">
-                <svg class="social-icon footer-social-icon" width="20" height="20">
+              <a
+                class="social-link footer-social-link"
+                href="https://www.youtube.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Watch Charm на YouTube">
+                <svg
+                  class="social-icon footer-social-icon"
+                  width="20"
+                  height="20"
+                  aria-hidden="true">
                   <use href="./icons/sprite.svg#icon-youtube"></use>
                 </svg>
               </a>
@@ -646,14 +701,26 @@
         design
       </p>
       <div class="footer-nav-box">
-        <nav class="nav footer-nav">
+        <nav class="nav footer-nav" aria-label="Навігація у футері">
           <ul class="nav-list footer-nav-list">
-            <li class="footer-nav-link"><a href="index.html">Home</a></li>
-            <li class="footer-nav-link"><a href="#about-section">About Us</a></li>
-            <li class="footer-nav-link"><a href="#catalog-section">Catalog</a></li>
-            <li class="footer-nav-link"><a href="#sales-section">Sale</a></li>
-            <li class="footer-nav-link"><a href="#reviews-section">Reviews</a></li>
-            <li class="footer-nav-link"><a href="#contact-section">Contact Us</a></li>
+            <li class="nav-item footer-nav-item">
+              <a class="nav-link footer-nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item footer-nav-item">
+              <a class="nav-link footer-nav-link" href="#about-section">About Us</a>
+            </li>
+            <li class="nav-item footer-nav-item">
+              <a class="nav-link footer-nav-link" href="#catalog-section">Catalog</a>
+            </li>
+            <li class="nav-item footer-nav-item">
+              <a class="nav-link footer-nav-link" href="#sales-section">Sale</a>
+            </li>
+            <li class="nav-item footer-nav-item">
+              <a class="nav-link footer-nav-link" href="#reviews-section">Reviews</a>
+            </li>
+            <li class="nav-item footer-nav-item">
+              <a class="nav-link footer-nav-link" href="#contact-section">Contact Us</a>
+            </li>
           </ul>
         </nav>
         <address class="footer-address">1678 S. Pioneer Road Salt Lake City UT 84104</address>
@@ -674,55 +741,72 @@
 </footer>
 
 
-    <div class="mobile-menu js-menu-container">
+    <div class="mobile-menu js-menu-container" id="mobile-menu">
   <div class="mobile-menu-container">
     <button
       class="mobile-menu-button-close button-close js-close-menu"
       type="button"
       aria-label="Закрити меню">
-      <svg class="button-close-icon" width="24" height="24">
+      <svg class="button-close-icon" width="24" height="24" aria-hidden="true">
         <use href="./icons/sprite.svg#icon-x"></use>
       </svg>
     </button>
 
-    <nav class="nav menu-nav">
+    <nav class="nav menu-nav" aria-label="Мобільна навігація">
       <ul class="nav-list menu-nav-list">
-        <li class="nav-item menu-nav-item"><a class="nav-link menu-nav-link" href="/">Home</a></li>
-        <li class="nav-item menu-nav-item"
-          ><a class="nav-link menu-nav-link" href="#about-section">About Us</a></li
-        >
-        <li class="nav-item menu-nav-item"
-          ><a class="nav-link menu-nav-link" href="#catalog-section">Catalog</a></li
-        >
-        <li class="nav-item menu-nav-item"
-          ><a class="nav-link menu-nav-link" href="#sales-section">Sale</a></li
-        >
-        <li class="nav-item menu-nav-item"
-          ><a class="nav-link menu-nav-link" href="#reviews-section">Reviews</a></li
-        >
-        <li class="nav-item menu-nav-item"
-          ><a class="nav-link menu-nav-link" href="#contact-section">Contact Us</a></li
-        >
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="#about-section">About Us</a>
+        </li>
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="#catalog-section">Catalog</a>
+        </li>
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="#sales-section">Sale</a>
+        </li>
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="#reviews-section">Reviews</a>
+        </li>
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="#contact-section">Contact Us</a>
+        </li>
       </ul>
     </nav>
     <ul class="social-list menu-social-list">
       <li class="social-item menu-social-item">
-        <a class="social-link menu-social-link" href="https://www.facebook.com/">
-          <svg class="social-icon menu-social-icon" width="20" height="20">
+        <a
+          class="social-link menu-social-link"
+          href="https://www.facebook.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm на Facebook">
+          <svg class="social-icon menu-social-icon" width="20" height="20" aria-hidden="true">
             <use href="./icons/sprite.svg#icon-facebook"></use>
           </svg>
         </a>
       </li>
       <li class="social-item menu-social-item">
-        <a class="social-link menu-social-link" href="https://www.instagram.com/">
-          <svg class="social-icon menu-social-icon" width="20" height="20">
+        <a
+          class="social-link menu-social-link"
+          href="https://www.instagram.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm в Instagram">
+          <svg class="social-icon menu-social-icon" width="20" height="20" aria-hidden="true">
             <use href="./icons/sprite.svg#icon-instagram"></use>
           </svg>
         </a>
       </li>
       <li class="social-item menu-social-item">
-        <a class="social-link menu-social-link" href="https://www.youtube.com/">
-          <svg class="social-icon menu-social-icon" width="20" height="20">
+        <a
+          class="social-link menu-social-link"
+          href="https://www.youtube.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm на YouTube">
+          <svg class="social-icon menu-social-icon" width="20" height="20" aria-hidden="true">
             <use href="./icons/sprite.svg#icon-youtube"></use>
           </svg>
         </a>
@@ -743,6 +827,6 @@
   </svg>
 </a>
 
-
+
   </body>
 </html>
