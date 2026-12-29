@@ -1,52 +1,69 @@
-<div class="mobile-menu js-menu-container">
+<div class="mobile-menu js-menu-container" id="mobile-menu">
   <div class="mobile-menu-container">
     <button
       class="mobile-menu-button-close button-close js-close-menu"
       type="button"
       aria-label="Закрити меню">
-      <svg class="button-close-icon" width="24" height="24">
+      <svg class="button-close-icon" width="24" height="24" aria-hidden="true">
         <use href="/icons/sprite.svg#icon-x"></use>
       </svg>
     </button>
 
-    <nav class="nav menu-nav">
+    <nav class="nav menu-nav" aria-label="Мобільна навігація">
       <ul class="nav-list menu-nav-list">
-        <li class="nav-item menu-nav-item"><a class="nav-link menu-nav-link" href="/">Home</a></li>
-        <li class="nav-item menu-nav-item"
-          ><a class="nav-link menu-nav-link" href="#about-section">About Us</a></li
-        >
-        <li class="nav-item menu-nav-item"
-          ><a class="nav-link menu-nav-link" href="#catalog-section">Catalog</a></li
-        >
-        <li class="nav-item menu-nav-item"
-          ><a class="nav-link menu-nav-link" href="#sales-section">Sale</a></li
-        >
-        <li class="nav-item menu-nav-item"
-          ><a class="nav-link menu-nav-link" href="#reviews-section">Reviews</a></li
-        >
-        <li class="nav-item menu-nav-item"
-          ><a class="nav-link menu-nav-link" href="#contact-section">Contact Us</a></li
-        >
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="#about-section">About Us</a>
+        </li>
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="#catalog-section">Catalog</a>
+        </li>
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="#sales-section">Sale</a>
+        </li>
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="#reviews-section">Reviews</a>
+        </li>
+        <li class="nav-item menu-nav-item">
+          <a class="nav-link menu-nav-link" href="#contact-section">Contact Us</a>
+        </li>
       </ul>
     </nav>
     <ul class="social-list menu-social-list">
       <li class="social-item menu-social-item">
-        <a class="social-link menu-social-link" href="https://www.facebook.com/">
-          <svg class="social-icon menu-social-icon" width="20" height="20">
+        <a
+          class="social-link menu-social-link"
+          href="https://www.facebook.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm на Facebook">
+          <svg class="social-icon menu-social-icon" width="20" height="20" aria-hidden="true">
             <use href="/icons/sprite.svg#icon-facebook"></use>
           </svg>
         </a>
       </li>
       <li class="social-item menu-social-item">
-        <a class="social-link menu-social-link" href="https://www.instagram.com/">
-          <svg class="social-icon menu-social-icon" width="20" height="20">
+        <a
+          class="social-link menu-social-link"
+          href="https://www.instagram.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm в Instagram">
+          <svg class="social-icon menu-social-icon" width="20" height="20" aria-hidden="true">
             <use href="/icons/sprite.svg#icon-instagram"></use>
           </svg>
         </a>
       </li>
       <li class="social-item menu-social-item">
-        <a class="social-link menu-social-link" href="https://www.youtube.com/">
-          <svg class="social-icon menu-social-icon" width="20" height="20">
+        <a
+          class="social-link menu-social-link"
+          href="https://www.youtube.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm на YouTube">
+          <svg class="social-icon menu-social-icon" width="20" height="20" aria-hidden="true">
             <use href="/icons/sprite.svg#icon-youtube"></use>
           </svg>
         </a>

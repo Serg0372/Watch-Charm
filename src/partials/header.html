@@ -2,7 +2,7 @@
   <div class="container header-container">
     <a href="index.html" class="logo header-logo">watchcharm</a>
 
-    <nav class="nav header-nav">
+    <nav class="nav header-nav" aria-label="Основна навігація">
       <ul class="nav-list header-nav-list">
         <li class="nav-item header-nav-item">
           <a class="nav-link header-nav-link" href="index.html">Home</a>
@@ -27,33 +27,48 @@
 
     <ul class="social-list header-social-list">
       <li class="social-item header-social-item">
-        <a class="social-link header-social-link" href="https://www.facebook.com/" target="_blank">
-          <svg class="social-icon header-social-icon" width="20" height="20">
+        <a
+          class="social-link header-social-link"
+          href="https://www.facebook.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm на Facebook">
+          <svg class="social-icon header-social-icon" width="20" height="20" aria-hidden="true">
             <use href="/icons/sprite.svg#icon-facebook"></use>
           </svg>
         </a>
       </li>
       <li class="social-item header-social-item">
-        <a class="social-link header-social-link" href="https://www.instagram.com/" target="_blank">
-          <svg class="social-icon header-social-icon" width="20" height="20">
+        <a
+          class="social-link header-social-link"
+          href="https://www.instagram.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm в Instagram">
+          <svg class="social-icon header-social-icon" width="20" height="20" aria-hidden="true">
             <use href="/icons/sprite.svg#icon-instagram"></use>
           </svg>
         </a>
       </li>
       <li class="social-item header-social-item">
-        <a class="social-link header-social-link" href="https://www.youtube.com/" target="_blank">
-          <svg class="social-icon header-social-icon" width="20" height="20">
+        <a
+          class="social-link header-social-link"
+          href="https://www.youtube.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Charm на YouTube">
+          <svg class="social-icon header-social-icon" width="20" height="20" aria-hidden="true">
             <use href="/icons/sprite.svg#icon-youtube"></use>
           </svg>
         </a>
       </li>
     </ul>
-
     <button
       class="burger-menu js-open-menu"
       type="button"
       aria-expanded="false"
-      aria-controls="mobile-menu">
+      aria-controls="mobile-menu"
+      aria-label="Відкрити меню">
       <svg class="burger-icon" width="34" height="34">
         <use href="/icons/sprite.svg#icon-menu"></use>
       </svg>
